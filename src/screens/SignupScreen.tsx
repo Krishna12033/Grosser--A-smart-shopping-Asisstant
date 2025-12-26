@@ -25,7 +25,7 @@ export const SignupScreen: React.FC = () => {
 
   const handleSignup = () => {
     // Would call API
-    console.log('Signup:', {email, password, firstName, lastName, phoneNumber});
+    console.log('Signup attempt for user:', email);
   };
 
   const isValid =

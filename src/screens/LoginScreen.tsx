@@ -22,7 +22,7 @@ export const LoginScreen: React.FC = () => {
 
   const handleLogin = () => {
     // Would call API
-    console.log('Login:', {email, password});
+    console.log('Login attempt for user:', email);
   };
 
   const handleGoogleLogin = () => {
